@@ -1,0 +1,6 @@
+gradio==4.29.0
+gradio_calendar==0.0.4
+opencv-python==4.8.1.78
+boto3==1.34.52
+Pillow==10.4.0  # For PIL (Python Imaging Library)
+numpy==1.25.2  # Add numpy version for array operations
